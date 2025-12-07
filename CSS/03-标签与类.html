@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        /* 选中同名标签设置同样颜色，无法差异化 */
+        p{
+            color: red;
+        }
+        .red{
+            color: blue; 
+        }
+        .size{
+            font-size: 50px;
+        }
+
+    </style>
+</head>
+<body>
+    <p class="red">自动</p>
+    <p>你好</p>
+    <p>不会</p>
+    <div class="red size">一个标签可以多个类名</div>
+</body>
+</html>
